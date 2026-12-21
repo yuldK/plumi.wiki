@@ -30,8 +30,15 @@ The default view is a list. In the **Candidates** header, select **Tree view** j
 ![Tree view showing separate caches under src, api and ui](https://raw.githubusercontent.com/wiki/yuldk/plumi/images/en/candidate-tree.png)
 
 - Click the arrow next to a folder name or double-click the folder row to expand or collapse it.
-- Intermediate folders have no checkbox. To select only the API cache in this example, expand `src → api` and check only the `__pycache__` under it.
+- A folder's checkbox checks every candidate under it. Select it again to clear them. To select only the API cache in this example, check only the `api` folder. Items that require individual review are skipped.
+- Right-click a folder to use **Check by Grade** or **Clean Up by Grade…**. For example, **Grade H or Higher** selects only grades C and H. Cleaning up opens a confirmation dialog with that folder's candidates only. Other checked items are not moved.
 - Checked items stay checked when you collapse a folder. **Check All** includes eligible candidates in collapsed folders and skips items that require individual review.
+
+## Show candidates in the zoomed folder
+
+When you zoom in to a folder on the map, **Candidates** shows only the items under that folder. Select the folder name in the header, such as `src ×`, to zoom out and see every candidate again. To always see every candidate, turn off **View → Show only candidates in the zoomed folder**.
+
+Items you checked in other folders stay checked while they are out of view. The confirmation dialog tells you how many there are.
 
 ## Move items to the Recycle Bin
 
